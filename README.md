@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0888-fair-candy-swap](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0888-fair-candy-swap) |
 | [0904-fruit-into-baskets](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0904-fruit-into-baskets) |
 | [1140-stone-game-ii](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1140-stone-game-ii) |
+| [1146-snapshot-array](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1146-snapshot-array) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1202-smallest-string-with-swaps](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1254-number-of-closed-islands) |
@@ -180,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0904-fruit-into-baskets) |
 | [0981-time-based-key-value-store](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0981-time-based-key-value-store) |
 | [1096-brace-expansion-ii](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1096-brace-expansion-ii) |
+| [1146-snapshot-array](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1146-snapshot-array) |
 | [1202-smallest-string-with-swaps](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1202-smallest-string-with-swaps) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1357-apply-discount-every-n-orders](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1357-apply-discount-every-n-orders) |
@@ -421,6 +423,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0744-find-smallest-letter-greater-than-target](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0888-fair-candy-swap](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0888-fair-candy-swap) |
 | [0981-time-based-key-value-store](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0981-time-based-key-value-store) |
+| [1146-snapshot-array](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1146-snapshot-array) |
 | [1201-ugly-number-iii](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1201-ugly-number-iii) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1346-check-if-n-and-its-double-exist) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
@@ -890,6 +893,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0155-min-stack](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0155-min-stack) |
 | [0981-time-based-key-value-store](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0981-time-based-key-value-store) |
+| [1146-snapshot-array](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1146-snapshot-array) |
 | [1352-product-of-the-last-k-numbers](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1357-apply-discount-every-n-orders) |
 ## Segment Tree
@@ -1071,4 +1075,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/2097-valid-arrangement-of-pairs) |
+## Persistent Data Structure
+|  |
+| ------- |
+| [1146-snapshot-array](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1146-snapshot-array) |
 <!---LeetCode Topics End-->
