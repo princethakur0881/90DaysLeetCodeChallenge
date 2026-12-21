@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0480-sliding-window-median](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0480-sliding-window-median) |
 | [0486-predict-the-winner](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0486-predict-the-winner) |
 | [0496-next-greater-element-i](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0496-next-greater-element-i) |
+| [0540-single-element-in-a-sorted-array](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0540-single-element-in-a-sorted-array) |
 | [0553-optimal-division](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0553-optimal-division) |
 | [0587-erect-the-fence](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0587-erect-the-fence) |
 | [0628-maximum-product-of-three-numbers](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0628-maximum-product-of-three-numbers) |
@@ -448,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0400-nth-digit](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0400-nth-digit) |
 | [0436-find-right-interval](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0436-find-right-interval) |
 | [0441-arranging-coins](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0441-arranging-coins) |
+| [0540-single-element-in-a-sorted-array](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0888-fair-candy-swap](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0888-fair-candy-swap) |
