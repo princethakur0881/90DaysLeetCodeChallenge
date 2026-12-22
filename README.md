@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0721-accounts-merge](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0721-accounts-merge) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0835-image-overlap](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0835-image-overlap) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0877-stone-game](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0877-stone-game) |
 | [0888-fair-candy-swap](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0888-fair-candy-swap) |
 | [0904-fruit-into-baskets](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0904-fruit-into-baskets) |
@@ -457,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0852-peak-index-in-a-mountain-array](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0852-peak-index-in-a-mountain-array) |
 | [0888-fair-candy-swap](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0888-fair-candy-swap) |
 | [0981-time-based-key-value-store](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0981-time-based-key-value-store) |
 | [1146-snapshot-array](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/1146-snapshot-array) |
@@ -1147,4 +1149,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Ternary Search
+|  |
+| ------- |
+| [0852-peak-index-in-a-mountain-array](https://github.com/princethakur0881/90DaysLeetCodeChallenge/tree/master/0852-peak-index-in-a-mountain-array) |
 <!---LeetCode Topics End-->
